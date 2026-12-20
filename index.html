@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aguante la familia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Fraunces:opsz,wght@9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="wood-plank">
+    <div class="wood-plank-board">
+      <span class="wood-plank-nail wood-plank-nail-left" aria-hidden="true"></span>
+      <h1 class="wood-plank-title">Aguante la familia</h1>
+      <span class="wood-plank-nail wood-plank-nail-right" aria-hidden="true"></span>
+    </div>
+  </header>
+
+  <main class="gallery-stage">
+    <div class="polaroid-column">
+      <div class="sisal-rope sisal-rope-left" aria-hidden="true"></div>
+      <div class="sisal-rope sisal-rope-right" aria-hidden="true"></div>
+      <ol id="polaroid-list" class="polaroid-list" aria-label="Galería de fotos familiares"></ol>
+    </div>
+  </main>
+
+  <dialog id="photo-lightbox" class="photo-lightbox" closedby="any" aria-labelledby="lightbox-date">
+    <div class="lightbox-frame">
+      <button type="button" id="lightbox-close-button" class="lightbox-close-button" aria-label="Cerrar foto ampliada" autofocus>&times;</button>
+      <div class="lightbox-media-row">
+        <button type="button" id="lightbox-prev-button" class="lightbox-nav-button lightbox-nav-prev" aria-label="Foto anterior">&#8249;</button>
+        <div class="lightbox-image-wrapper">
+          <img id="lightbox-image" class="lightbox-image" src="" alt="">
+        </div>
+        <button type="button" id="lightbox-next-button" class="lightbox-nav-button lightbox-nav-next" aria-label="Foto siguiente">&#8250;</button>
+      </div>
+      <div class="lightbox-caption-bar">
+        <h1 id="lightbox-date" class="lightbox-date"></h1>
+        <p id="lightbox-counter" class="lightbox-counter"></p>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
